@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-cream text-berry antialiased;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.romantic-bg {
+  background: radial-gradient(circle at top left, #ffd9e8 0%, #fff8f3 40%, #f3e8ff 100%);
+}
